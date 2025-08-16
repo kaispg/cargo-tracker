@@ -39,7 +39,7 @@
       resultDiv.innerHTML = '<p>🔍 Sedang mencari...</p>';
 
       // 🔥 GANTI BARIS INI DENGAN URL BACKEND ANDA DARI RAILWAY
-      const backendUrl = 'https://cargo-tracker-production.up.railway.app/';
+      const backendUrl = 'https://cargo-tracker-production.up.railway.app';
       const response = await fetch(`${backendUrl}/api/track/${awb}`);
       const data = await response.json();
 
